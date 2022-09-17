@@ -1,1 +1,1 @@
-Welcome to the Dodo-Bot wiki!
+this wiki aims to provide information about the bot itself, this wiki is an replacement in favor of the old one for [bdfd](https://github.com/DodoGames7/Dodo-Bot-Wiki) version of the bot
