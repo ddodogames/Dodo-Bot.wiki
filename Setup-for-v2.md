@@ -17,6 +17,7 @@ npm install
 ```
 This will install all the packages needed for the bot to start.
 
+
 5. Start the bot with `node index.js` and Dodo-Bot will now start
 6. (Optional): by default, the bot's prefix is `n!` but can be changed however by going into the variables.js file.
 
