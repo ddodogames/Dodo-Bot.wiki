@@ -1,7 +1,7 @@
 This is a page for common questions! Check this before using Github discussions to talk about something.
 
 # Why is development usually slow?
-I'm the only person working on this project so it's common that it gets updates slowly. Updates not being worked on is also a result of me not having motivation or ideas to work on which is usually in these cases i would do bug fixes but since there's no bugs in Dodo-Bot version 2 (as of right now).
+I'm the only person working on this project so it's common that it gets updates slowly. Updates not being worked on is also a result of me not having motivation or ideas to work on which is usually in these cases i would do bug fixes but since there's no bugs in Dodo-Bot version 2 (as of right now). Then i would only do stuff when i have ideas or time to do so.
 
 I have been trying my best to improve since my bad start with v1 of the project but since i have real life problems, don't expect me to be real quick at improving hence why some stuff could not look right or feel off in the code. At the end, i'm a coder who wants to do projects for fun and not for the sake of money or anything else. After all, this is why my projects are always free and open source because i'm tired of premium stuff and much more.
 
