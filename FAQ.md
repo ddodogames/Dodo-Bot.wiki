@@ -8,4 +8,4 @@ I have been trying my best to improve since my bad start with v1 of the project 
 # Can't you just switch to discord.js and stop using aoi.js
 Originally, there was a djs rewrite version but went forgotten as well as a test version with just slash commands. Speaking of which discord.js is generally confusing for beginners even if you have javascript knowledge (at least the very basic ones). There were alternatives such as Eris but pretty much everyone relies on discord.js because they have every single thing added for each discord feature people want unlike most of the libraries.
 
-As for someone who have learning problems, aoi.js was the least great solution in my opinion to start bot development without being stuck with an app or a website with premium subscriptions. I don't have plans on when Dodo-Bot will be rewritten to work with discord.js at the moment.
+As for someone who has learning problems, aoi.js was the least great solution in my opinion to start bot development without being stuck with an app or a website with premium subscriptions. I don't have plans on when Dodo-Bot will be rewritten to work with discord.js at the moment.
